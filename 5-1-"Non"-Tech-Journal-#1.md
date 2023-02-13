@@ -26,7 +26,8 @@
 1. Risk Management Roles
 * Step one consists of finding people who can fill the roles needed to organize and carry out the RMF
 2. Risk Management Strategy
-* 
+* Determine the risk tolerance and an overall strategy for the framework
+> * Risk tolerance refers to how much risk is acceptable to the organization
 3. Risk Assessment - Organization
 * 
 4. Organizationally-Tailored Control Baselines and Cybersecurity Framework Profiles
