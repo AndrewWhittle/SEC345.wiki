@@ -21,7 +21,7 @@
 > * Making an evaluation of someone based on appearance
 
 ## RMF
-* EMF is a process that provides a structured process to handle information security and risk management
+* RMF is a process that provides a structured process to handle information security and risk management
 ### RMF 7 Steps
 1. Risk Management Roles
 * Step one consists of finding people who can fill the roles needed to organize and carry out the RMF
