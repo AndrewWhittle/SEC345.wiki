@@ -23,10 +23,17 @@
 ## RMF
 * EMF is a process that provides a structured process to handle information security and risk management
 ### RMF 7 Steps
+1. Risk Management Roles
 * 
+2. Risk Management Strategy
 * 
+3. Risk Assessment - Organization
 * 
+4. Organizationally-Tailored Control Baselines and Cybersecurity Framework Profiles
 * 
+5. Common Control Identification
 * 
+6. Impact-Level Prioritization
 * 
+7. Continuous Monitoring Strategy
 * 
